@@ -1,63 +1,32 @@
-# Portafolio de Data Science - Carla Acuña Silva
+# Portafolio de datos ambientales y oceánicos | Carla Acuña Silva
 
-Este portafolio reúne proyectos reproducibles de análisis, modelamiento y
-comunicación de datos. Incluye aplicaciones a problemas de negocio y proyectos
-de analítica ambiental y geoespacial.
+<p align="justify">Este portafolio reúne trabajos de modelación oceánica, teledetección y análisis territorial desarrollados con herramientas de ciencia de datos. Los proyectos documentan la preparación de datos, los métodos de análisis y la comunicación visual de resultados ambientales.</p>
 
-## Enfoque profesional
+## Proyectos
 
-Desarrollo análisis reproducibles para apoyar decisiones a partir de datos. Mi
-experiencia ambiental aporta práctica con datos espaciales, multifuente y
-contextos territoriales; los proyectos de negocio y machine learning muestran
-que estas capacidades son transferibles a otros problemas analíticos.
+### Simulación oceánica del norte de Chile, 2019
 
-## Analítica de negocio y machine learning
+<p align="justify">Se configuró y ejecutó una simulación histórica con CROCO para el océano frente al norte de Chile. Los resultados de 2019 se procesaron con Python y se representaron mediante una animación mensual de temperatura, salinidad y corrientes superficiales. El repositorio reúne el método de preparación, un cuaderno de visualización y un resumen derivado de los resultados.</p>
 
-### Predicción y segmentación de abandono de clientes
+[Ver proyecto y animación](https://github.com/cacuasilva/croco-chile-norte-2019)
 
-Proyecto end-to-end basado en el conjunto público **IBM Telco Customer Churn**.
+### Dinámica de los humedales de El Yali
 
-[Ver repositorio](https://github.com/cacuasilva/customer-churn-data-science)
+<p align="justify">Se examinó la variación estacional del agua abierta y la condición espectral de la vegetación en Albufera, Laguna Colejuda y Laguna Matanza entre 2019 y 2025. El análisis integró imágenes Sentinel-2, índices MNDWI y NDVI, y precipitación CHIRPS. El repositorio presenta la metodología, cartografía e informe técnico.</p>
 
-**Pregunta:** ¿qué clientes presentan mayor riesgo de abandonar el servicio y
-qué acciones de retención pueden priorizarse?
-
-**Demuestra:**
-
-- Python y pandas para preparación y análisis de datos.
-- SQL para responder preguntas de negocio.
-- Análisis exploratorio y visualización.
-- Segmentación con clustering.
-- Clasificación y evaluación de modelos.
-- Documentación y comunicación de hallazgos.
-
-**Resultados destacados:** identificación de un segmento prioritario con 61,04
-% de abandono y evaluación de una regresión logística con ROC-AUC de 0,8461.
-
-## Analítica ambiental y territorial
+[Ver proyecto](https://github.com/cacuasilva/Wetland-Monitoring-El-Yali)
 
 ### Monitoreo satelital y análisis territorial
 
-Proyecto de análisis multitemporal mediante imágenes satelitales, Python,
-Google Earth Engine y herramientas GIS.
+<p align="justify">Se desarrolló un análisis multitemporal del Distrito Gabriela Mistral con imágenes Landsat, Google Earth Engine, Python y QGIS. El trabajo incorporó indicadores espectrales, cartografía y una aplicación interactiva para consultar los resultados seleccionados.</p>
 
-[Ver repositorio](https://github.com/cacuasilva/monitoreo-satelital-gis-mineria)
+[Ver proyecto](https://github.com/cacuasilva/monitoreo-satelital-gis-mineria) · [Abrir aplicación](https://monitoreo-satelital-gis-mineria.streamlit.app/)
 
-[Ver dashboard interactivo](https://monitoreo-satelital-gis-mineria.streamlit.app/)
+## Herramientas
 
-**Demuestra:**
-
-- Preparación y control de calidad de datos espaciales.
-- Automatización de procesos analíticos.
-- Construcción de indicadores territoriales.
-- Visualización cartográfica y elaboración de informes técnicos.
-- Comunicación de resultados para apoyar decisiones ambientales.
-
-## Tecnologías
-
-Python · R · pandas · NumPy · scikit-learn · SQL · SQLite · Matplotlib ·
-Seaborn · Jupyter · Git · Google Earth Engine · QGIS
+<p align="justify">CROCO y CROCO Tools para modelación oceánica; Python, NumPy, pandas, Matplotlib y Jupyter para procesamiento y visualización; Google Earth Engine, QGIS y datos satelitales para análisis espacial. Los proyectos incluyen documentación técnica y fuentes de datos en sus respectivos repositorios.</p>
 
 ## Contacto
 
-Carla Acuña Silva — Santiago, Chile.
+Carla Acuña Silva · Santiago, Chile
+
